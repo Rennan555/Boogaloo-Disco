@@ -20,6 +20,7 @@ config/icon="res://assets/sprites/placeholders/icon.svg"
 KeyboardInput="*uid://c8n636sd3wfoi"
 DiscoManagement="*uid://d3b82jtub3sdx"
 AudioManagement="*uid://b7akri27mlil0"
+ScenesManager="*uid://cupmc7hi2n03p"
 
 [display]
 

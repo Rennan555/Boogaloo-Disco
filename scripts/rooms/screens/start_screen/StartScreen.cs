@@ -6,18 +6,16 @@ public partial class StartScreen : Control
 	[Export]
 	public AudioStream BackgroundAudio;
 	
-	private const String StartScenePath = "res://scenes/rooms/disco/disco.tscn";
-	
-	private AudioManagement _audioManager;
+	private const string StartScenePath = "res://scenes/rooms/disco/disco.tscn";
 	
 	public override void _Ready()
 	{
-		_audioManager = GetNode<AudioManagement>("/root/AudioManagement");
-		_audioManager.PlayStream(BackgroundAudio);
+		AudioManagement.Instance.PlayStream(BackgroundAudio);
 	}
 	
 	public void StartGame()
 	{
-		GetTree().ChangeSceneToFile(StartScenePath);
+		
+		ScenesManager.Instance.ChangeScene(StartScenePath);
 	}
 }
