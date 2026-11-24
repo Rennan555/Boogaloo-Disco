@@ -124,3 +124,6 @@ shape = SubResource("RectangleShape2D_tlaso")
 
 [node name="GrabbedItemNode" type="Node2D" parent="." index="3" unique_id=60946016]
 position = Vector2(0, -7)
+
+[node name="ItemDropMarker" type="Marker2D" parent="." index="4" unique_id=422338790]
+position = Vector2(0, 11)
