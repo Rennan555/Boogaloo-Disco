@@ -64,6 +64,7 @@ public partial class Player : Character
 			{
 				Node node = result["collider"].AsGodotObject() as Node;
 
+				GD.Print(node.IsInGroup("TrashBin"));
 				if (node != null && node.IsInGroup("TrashBin"))
 				{
 					trashFound = true;

@@ -64,7 +64,7 @@ FilthValue = 10.0
 [node name="PC" parent="InstancesNode" unique_id=767128199 instance=ExtResource("5_5lsf2")]
 position = Vector2(252, 90)
 
-[node name="TrashBinNode" parent="InstancesNode" unique_id=910571214 instance=ExtResource("7_o82lt")]
+[node name="TrashBinNode" parent="InstancesNode" unique_id=910571214 groups=["TrashBin"] instance=ExtResource("7_o82lt")]
 position = Vector2(236, 205)
 
 [node name="UiLayer" type="CanvasLayer" parent="." unique_id=609722403]
