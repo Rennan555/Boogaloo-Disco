@@ -55,6 +55,27 @@ public partial class Player : Character
 		Vector2 location = _dropMarker.Position;
 		Item item = GetItem();
 
+		if (item is Trash trash)
+		{
+			Godot.Collections.Array<Godot.Collections.Dictionary> results = MarkersFunctions.Instance.GetNodesAtMarker(_dropMarker);
+			bool trashFound = false;
+
+			foreach (var result in results)
+			{
+				Node node = result["collider"].AsGodotObject() as Node;
+
+				if (node != null && node.IsInGroup("TrashBin"))
+				{
+					trashFound = true;
+				}
+			}
+
+			if (trashFound)
+			{
+				trash.TrashUp();
+			}
+		}
+
 		item.Position = location;
 		item.Reparent(GetTree().Root);
 	}

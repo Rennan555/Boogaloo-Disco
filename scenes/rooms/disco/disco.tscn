@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bst3ev280e4eg" path="res://scenes/items/trash/trash.tscn" id="4_rkgys"]
 [ext_resource type="PackedScene" uid="uid://ct55gvl1s42im" path="res://scenes/uis/disco_displays/disco_displays.tscn" id="4_wy447"]
 [ext_resource type="PackedScene" uid="uid://hqlt8ycifxss" path="res://scenes/objects/pc/pc.tscn" id="5_5lsf2"]
+[ext_resource type="PackedScene" uid="uid://8tvv7ka3lrwp" path="res://scenes/objects/trash_bin/TrashBinNode.tscn" id="7_o82lt"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5lsf2"]
 texture = ExtResource("1_dynh0")
@@ -62,6 +63,9 @@ FilthValue = 10.0
 
 [node name="PC" parent="InstancesNode" unique_id=767128199 instance=ExtResource("5_5lsf2")]
 position = Vector2(252, 90)
+
+[node name="TrashBinNode" parent="InstancesNode" unique_id=910571214 instance=ExtResource("7_o82lt")]
+position = Vector2(236, 205)
 
 [node name="UiLayer" type="CanvasLayer" parent="." unique_id=609722403]
 layer = -3

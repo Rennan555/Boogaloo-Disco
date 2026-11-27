@@ -3,6 +3,9 @@ using System;
 
 public partial class Trash : Item
 {
+	[Signal]
+	public delegate void TrashedUpEventHandler();
+
 	[Export]
 	public float FilthValue;
 	
@@ -22,6 +25,15 @@ public partial class Trash : Item
 		
 		_player.AddGrabbedItem((Item)Duplicate());
 		_dissco_manager.Filth -= FilthValue;
+		QueueFree();
+	}
+
+	public void TrashUp()
+	{
+		EmitSignal(SignalName.TrashedUp);
+
+		_dissco_manager.Filth -= FilthValue;
+		_dissco_manager.TrashCount --;
 		QueueFree();
 	}
 }

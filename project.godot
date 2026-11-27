@@ -21,6 +21,7 @@ KeyboardInput="*uid://c8n636sd3wfoi"
 DiscoManagement="*uid://d3b82jtub3sdx"
 AudioManagement="*uid://b7akri27mlil0"
 ScenesManager="*uid://cupmc7hi2n03p"
+MarkersFunctions="*uid://k6e3rgkmhsg4"
 
 [display]
 
@@ -33,6 +34,10 @@ window/stretch/aspect="expand"
 [dotnet]
 
 project/assembly_name="Eletric Boogaloo"
+
+[global_group]
+
+TrashBin="Object used to remove Trash items when dropped"
 
 [input]
 
